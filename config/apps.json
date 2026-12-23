@@ -1,0 +1,39 @@
+{
+  "apps": [
+    {
+      "id": "about",
+      "name": "About",
+      "glyph": "i",
+      "icon": "star",
+      "color": "#5b5a8a",
+      "dock": true,
+      "home": true
+    },
+    {
+      "id": "themes",
+      "name": "Themes",
+      "glyph": "T",
+      "icon": "themes",
+      "color": "#3c7a6b",
+      "dock": true,
+      "home": true
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "glyph": "S",
+      "icon": "settings",
+      "color": "#2b6f8a",
+      "dock": true,
+      "home": true
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "glyph": ">_",
+      "color": "#4a6a7a",
+      "dock": true,
+      "home": true
+    }
+  ]
+}

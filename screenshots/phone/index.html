@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThymeWM — Motorola Backflip (320×480)</title>
+<style>
+  body { margin: 0; padding: 24px; background: #10151c; color: #e6eef5; font: 15px/1.4 system-ui, sans-serif; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  p { margin: 0 0 20px; color: #9fb1c2; }
+  .grid { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; }
+  figure { margin: 0; background: #18222d; border: 1px solid #2c4254; border-radius: 10px; padding: 10px; }
+  img { display: block; width: 320px; height: 480px; border-radius: 4px; }
+  figcaption { margin-top: 8px; font-size: 13px; color: #b8c8d8; text-align: center; }
+</style>
+<h1>ThymeWM on Motorola Backflip — 320×480 fbdev</h1>
+<p>Fresh ARMv6 build, tested via evdev touch injection and framebuffer capture.</p>
+<div class="grid">
+  <figure><img src="01-home.png"><figcaption>Home — status bar, 4 apps, clock widget, dock</figcaption></figure>
+  <figure><img src="02-apps-drawer.png"><figcaption>Apps drawer — live wallpaper, page dots</figcaption></figure>
+  <figure><img src="03-widgets.png"><figcaption>Widgets page — Clock, Search, System Monitor</figcaption></figure>
+  <figure><img src="04-terminal.png"><figcaption>Terminal — windowed below status bar, OSK above bottom</figcaption></figure>
+  <figure><img src="05-about.png"><figcaption>About — windowed, phone-sized title fits</figcaption></figure>
+  <figure><img src="06-settings.png"><figcaption>Settings — below status bar</figcaption></figure>
+  <figure><img src="07-themes.png"><figcaption>Themes — below status bar</figcaption></figure>
+  <figure><img src="08-xorg-xterm.png"><figcaption>Xorg handoff fixed — XTerm rendered in offscreen Xvfb with keyboard input</figcaption></figure>
+</div>

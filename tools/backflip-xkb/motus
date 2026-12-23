@@ -1,0 +1,49 @@
+// Motorola Backflip (motus) XKB layout.
+//
+// The ADP5588 slide-out keyboard has no number row: numbers live on the
+// QWERTY top row under the Alt key, and symbols on the home/bottom rows
+// (matching the Android adp5588_motus.kcm and the console motus.kmap).
+// This is the stock US layout plus the Alt key acting as ISO_Level3_Shift
+// (so apps do not mistake it for a Meta/Alt modifier).
+default partial alphanumeric_keys modifier_keys
+xkb_symbols "basic" {
+    include "us(basic)"
+    include "level3(ralt_switch)"
+    name[Group1]= "English (US, Motorola Backflip)";
+
+    key <LALT> { type[Group1]="ONE_LEVEL", symbols[Group1]=[ ISO_Level3_Shift ] };
+
+    // top row: numbers under Alt
+    key <AD01> { type[Group1]="FOUR_LEVEL", [ q, Q, 1, 1 ] };
+    key <AD02> { type[Group1]="FOUR_LEVEL", [ w, W, 2, 2 ] };
+    key <AD03> { type[Group1]="FOUR_LEVEL", [ e, E, 3, 3 ] };
+    key <AD04> { type[Group1]="FOUR_LEVEL", [ r, R, 4, 4 ] };
+    key <AD05> { type[Group1]="FOUR_LEVEL", [ t, T, 5, 5 ] };
+    key <AD06> { type[Group1]="FOUR_LEVEL", [ y, Y, 6, 6 ] };
+    key <AD07> { type[Group1]="FOUR_LEVEL", [ u, U, 7, 7 ] };
+    key <AD08> { type[Group1]="FOUR_LEVEL", [ i, I, 8, 8 ] };
+    key <AD09> { type[Group1]="FOUR_LEVEL", [ o, O, 9, 9 ] };
+    key <AD10> { type[Group1]="FOUR_LEVEL", [ p, P, 0, 0 ] };
+
+    // home row: symbols under Alt; Alt+Shift adds the func column
+    key <AC01> { type[Group1]="FOUR_LEVEL", [ a, A, exclam,       bar        ] };
+    key <AC02> { type[Group1]="FOUR_LEVEL", [ s, S, at,           at         ] };
+    key <AC03> { type[Group1]="FOUR_LEVEL", [ d, D, numbersign,   numbersign ] };
+    key <AC04> { type[Group1]="FOUR_LEVEL", [ f, F, dollar,       EuroSign   ] };
+    key <AC05> { type[Group1]="FOUR_LEVEL", [ g, G, percent,      percent    ] };
+    key <AC06> { type[Group1]="FOUR_LEVEL", [ h, H, ampersand,    asciicircum] };
+    key <AC07> { type[Group1]="FOUR_LEVEL", [ j, J, asterisk,     asciicircum] };
+    key <AC08> { type[Group1]="FOUR_LEVEL", [ k, K, parenleft,    less       ] };
+    key <AC09> { type[Group1]="FOUR_LEVEL", [ l, L, parenright,   greater    ] };
+
+    // bottom row
+    key <AB01> { type[Group1]="FOUR_LEVEL", [ z, Z, minus,        underscore ] };
+    key <AB02> { type[Group1]="FOUR_LEVEL", [ x, X, equal,        equal      ] };
+    key <AB03> { type[Group1]="FOUR_LEVEL", [ c, C, plus,         plus       ] };
+    key <AB04> { type[Group1]="FOUR_LEVEL", [ v, V, colon,        colon      ] };
+    key <AB05> { type[Group1]="FOUR_LEVEL", [ b, B, semicolon,    semicolon  ] };
+    key <AB06> { type[Group1]="FOUR_LEVEL", [ n, N, slash,        backslash  ] };
+    key <AB07> { type[Group1]="FOUR_LEVEL", [ m, M, apostrophe,   apostrophe ] };
+    key <AB08> { type[Group1]="FOUR_LEVEL", [ comma, less, quotedbl, quotedbl ] };
+    key <AB09> { type[Group1]="FOUR_LEVEL", [ period, greater, question, ellipsis ] };
+};

@@ -1,0 +1,15 @@
+# Build trees
+build/
+build-*/
+_deps/
+
+# Editor / tooling
+compile_commands.json
+.cache/
+__pycache__/
+*.pyc
+*.swp
+
+# Theme drops: keep the directory, never commit third-party APKs
+themes/incoming/*
+!themes/incoming/README.md

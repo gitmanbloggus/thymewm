@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "org.thymewm.system-monitor",
+  "name": "System Monitor",
+  "version": "1.0",
+  "author": "ThymeWM example",
+  "size": "2,2",
+  "update_ms": 1000,
+  "background": "#0d1822",
+  "background_opacity": 82,
+  "border_color": "#5ad1e6",
+  "border_width": 1,
+  "radius": 12,
+  "open_app": "clock",
+  "elements": [
+    { "type": "text", "x": 5, "y": 6, "w": 90, "h": 34,
+      "text": "{time:%H:%M}", "font_size": 24, "align": "center", "color": "#f2f7fa" },
+    { "type": "text", "x": 5, "y": 38, "w": 90, "h": 16,
+      "text": "{date:%a %d %b}", "font_size": 12, "align": "center", "color": "#8ea4b8" },
+    { "type": "text", "x": 8, "y": 56, "w": 84, "h": 16,
+      "text": "{battery}  {charging}", "font_size": 12, "align": "center", "color": "#f2f7fa" },
+    { "type": "bar", "x": 10, "y": 76, "w": 80, "h": 10,
+      "radius": 5, "binding": "battery", "color": "#5ad1e6", "track_color": "#263747" },
+    { "type": "bar", "x": 10, "y": 89, "w": 80, "h": 6,
+      "radius": 3, "binding": "volume", "color": "#8ea4b8", "track_color": "#263747" }
+  ]
+}

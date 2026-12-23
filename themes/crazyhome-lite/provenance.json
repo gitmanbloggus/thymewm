@@ -1,0 +1,244 @@
+{
+  "importer": "thymewm theme_import 0.1.0",
+  "family": "crazyhome-lite",
+  "apk": {
+    "file": "Crazy_Home_Lite-2.16.apk",
+    "sha256": "9fde15a6a6a3aef55bce179db555775ff49c93f4811744097a1d6ae7613f9c3e",
+    "size": 3059904,
+    "package": "com.cdproductions.apps.crazyhomelite",
+    "version": "2.16"
+  },
+  "wallpaper_choice": 1,
+  "generated": [
+    {
+      "asset": "assets/wallpaper.rgb565",
+      "source": "res/drawable-mdpi/wallpaper.jpg",
+      "transform": "crop 320x480 from 640x480, RGB565"
+    },
+    {
+      "asset": "assets/icons/add.argb",
+      "source": "res/drawable-mdpi/icon_add.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/alarmclock.argb",
+      "source": "res/drawable-mdpi/icon_alarmclock.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/browser.argb",
+      "source": "res/drawable-mdpi/icon_browser.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/calculator.argb",
+      "source": "res/drawable-mdpi/icon_calculator.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/calendar.argb",
+      "source": "res/drawable-mdpi/icon_calendar.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/camcorder.argb",
+      "source": "res/drawable-mdpi/icon_camcorder.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/camera.argb",
+      "source": "res/drawable-mdpi/icon_camera.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/circle.argb",
+      "source": "res/drawable-mdpi/icon_circle.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/clock.argb",
+      "source": "res/drawable-mdpi/icon_clock.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/dialer.argb",
+      "source": "res/drawable-mdpi/icon_dialer.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/down.argb",
+      "source": "res/drawable-mdpi/icon_down.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/email.argb",
+      "source": "res/drawable-mdpi/icon_email.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/folder.argb",
+      "source": "res/drawable-mdpi/icon_folder.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/gallery.argb",
+      "source": "res/drawable-mdpi/icon_gallery.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/gear.argb",
+      "source": "res/drawable-mdpi/icon_gear.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/gmail.argb",
+      "source": "res/drawable-mdpi/icon_gmail.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/googletalk.argb",
+      "source": "res/drawable-mdpi/icon_googletalk.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/help.argb",
+      "source": "res/drawable-mdpi/icon_help.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/home.argb",
+      "source": "res/drawable-mdpi/icon_home.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/home_stock.argb",
+      "source": "res/drawable-mdpi/icon_home_stock.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/im.argb",
+      "source": "res/drawable-mdpi/icon_im.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/maps.argb",
+      "source": "res/drawable-mdpi/icon_maps.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/market.argb",
+      "source": "res/drawable-mdpi/icon_market.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/messaging.argb",
+      "source": "res/drawable-mdpi/icon_messaging.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/monitor.argb",
+      "source": "res/drawable-mdpi/icon_monitor.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/music.argb",
+      "source": "res/drawable-mdpi/icon_music.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/portfolio.argb",
+      "source": "res/drawable-mdpi/icon_portfolio.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/reset.argb",
+      "source": "res/drawable-mdpi/icon_reset.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/save.argb",
+      "source": "res/drawable-mdpi/icon_save.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/screen.argb",
+      "source": "res/drawable-mdpi/icon_screen.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/search.argb",
+      "source": "res/drawable-mdpi/icon_search.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/settings.argb",
+      "source": "res/drawable-mdpi/icon_settings.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/shortcut.argb",
+      "source": "res/drawable-mdpi/icon_shortcut.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/star.argb",
+      "source": "res/drawable-mdpi/icon_star.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/themes.argb",
+      "source": "res/drawable-mdpi/icon_themes.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/voicedialer.argb",
+      "source": "res/drawable-mdpi/icon_voicedialer.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icons/youtube.argb",
+      "source": "res/drawable-mdpi/icon_youtube.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/dock_bg.argb",
+      "source": "res/drawable-port/dock_tray.png",
+      "transform": "LA -> ARGB8888, alpha preserved"
+    },
+    {
+      "asset": "assets/dock_all_apps.argb",
+      "source": "res/drawable-port/all_apps_button.png",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/icon_tasks.argb",
+      "source": "thymewm generated",
+      "transform": "48x48 ARGB8888"
+    },
+    {
+      "asset": "assets/nav_back.argb",
+      "source": "thymewm generated",
+      "transform": "32x32 ARGB8888 Android nav icon"
+    },
+    {
+      "asset": "assets/nav_home.argb",
+      "source": "thymewm generated",
+      "transform": "32x32 ARGB8888 Android nav icon"
+    },
+    {
+      "asset": "assets/nav_recent.argb",
+      "source": "thymewm generated",
+      "transform": "32x32 ARGB8888 Android nav icon"
+    },
+    {
+      "asset": "assets/drawer_bg.rgb565",
+      "source": "res/drawable-hdpi/drawer_bg.png",
+      "transform": "resize 320x399, RGB565"
+    },
+    {
+      "asset": "assets/clock_dial.argb",
+      "source": "res/drawable-hdpi/clock_dial.png",
+      "transform": "resize 256x256, ARGB8888"
+    }
+  ]
+}

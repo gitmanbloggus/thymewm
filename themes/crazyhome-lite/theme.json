@@ -1,0 +1,345 @@
+{
+  "schema": 1,
+  "id": "crazyhome-lite",
+  "name": "Crazy Home Lite",
+  "version": "2.16",
+  "author": "CD Productions (imported from APK)",
+  "palette": {
+    "background": "#0d1014",
+    "background_end": "#1b232c",
+    "surface": "#11161c",
+    "surface_alt": "#1b232c",
+    "accent": "#33b5e5",
+    "on_background": "#ffffff",
+    "on_surface": "#e6edf3",
+    "on_accent": "#061019",
+    "muted": "#93a4b5"
+  },
+  "wallpaper": {
+    "type": "image",
+    "image": "assets/wallpaper.rgb565",
+    "width": 320,
+    "height": 480
+  },
+  "images": {
+    "dock_bg": {
+      "image": "assets/dock_bg.argb",
+      "width": 320,
+      "height": 56
+    },
+    "dock_all_apps": {
+      "image": "assets/dock_all_apps.argb",
+      "width": 48,
+      "height": 48
+    },
+    "dock_home": {
+      "image": "assets/icons/home.argb",
+      "width": 48,
+      "height": 48
+    },
+    "dock_tasks": {
+      "image": "assets/icon_tasks.argb",
+      "width": 48,
+      "height": 48
+    },
+    "nav_back": {
+      "image": "assets/nav_back.argb",
+      "width": 32,
+      "height": 32
+    },
+    "nav_home": {
+      "image": "assets/nav_home.argb",
+      "width": 32,
+      "height": 32
+    },
+    "nav_recent": {
+      "image": "assets/nav_recent.argb",
+      "width": 32,
+      "height": 32
+    },
+    "drawer_bg": {
+      "image": "assets/drawer_bg.rgb565",
+      "width": 320,
+      "height": 399,
+      "format": "rgb565"
+    },
+    "clock_dial": {
+      "image": "assets/clock_dial.argb",
+      "width": 256,
+      "height": 256
+    }
+  },
+  "icons": {
+    "add": {
+      "image": "assets/icons/add.argb",
+      "width": 48,
+      "height": 48
+    },
+    "alarmclock": {
+      "image": "assets/icons/alarmclock.argb",
+      "width": 48,
+      "height": 48
+    },
+    "browser": {
+      "image": "assets/icons/browser.argb",
+      "width": 48,
+      "height": 48
+    },
+    "calculator": {
+      "image": "assets/icons/calculator.argb",
+      "width": 48,
+      "height": 48
+    },
+    "calendar": {
+      "image": "assets/icons/calendar.argb",
+      "width": 48,
+      "height": 48
+    },
+    "camcorder": {
+      "image": "assets/icons/camcorder.argb",
+      "width": 48,
+      "height": 48
+    },
+    "camera": {
+      "image": "assets/icons/camera.argb",
+      "width": 48,
+      "height": 48
+    },
+    "circle": {
+      "image": "assets/icons/circle.argb",
+      "width": 48,
+      "height": 48
+    },
+    "clock": {
+      "image": "assets/icons/clock.argb",
+      "width": 48,
+      "height": 48
+    },
+    "dialer": {
+      "image": "assets/icons/dialer.argb",
+      "width": 48,
+      "height": 48
+    },
+    "down": {
+      "image": "assets/icons/down.argb",
+      "width": 48,
+      "height": 48
+    },
+    "email": {
+      "image": "assets/icons/email.argb",
+      "width": 48,
+      "height": 48
+    },
+    "folder": {
+      "image": "assets/icons/folder.argb",
+      "width": 48,
+      "height": 48
+    },
+    "gallery": {
+      "image": "assets/icons/gallery.argb",
+      "width": 48,
+      "height": 48
+    },
+    "gear": {
+      "image": "assets/icons/gear.argb",
+      "width": 48,
+      "height": 48
+    },
+    "gmail": {
+      "image": "assets/icons/gmail.argb",
+      "width": 48,
+      "height": 48
+    },
+    "googletalk": {
+      "image": "assets/icons/googletalk.argb",
+      "width": 48,
+      "height": 48
+    },
+    "help": {
+      "image": "assets/icons/help.argb",
+      "width": 48,
+      "height": 48
+    },
+    "home": {
+      "image": "assets/icons/home.argb",
+      "width": 48,
+      "height": 48
+    },
+    "home_stock": {
+      "image": "assets/icons/home_stock.argb",
+      "width": 48,
+      "height": 48
+    },
+    "im": {
+      "image": "assets/icons/im.argb",
+      "width": 48,
+      "height": 48
+    },
+    "maps": {
+      "image": "assets/icons/maps.argb",
+      "width": 48,
+      "height": 48
+    },
+    "market": {
+      "image": "assets/icons/market.argb",
+      "width": 48,
+      "height": 48
+    },
+    "messaging": {
+      "image": "assets/icons/messaging.argb",
+      "width": 48,
+      "height": 48
+    },
+    "monitor": {
+      "image": "assets/icons/monitor.argb",
+      "width": 48,
+      "height": 48
+    },
+    "music": {
+      "image": "assets/icons/music.argb",
+      "width": 48,
+      "height": 48
+    },
+    "portfolio": {
+      "image": "assets/icons/portfolio.argb",
+      "width": 48,
+      "height": 48
+    },
+    "reset": {
+      "image": "assets/icons/reset.argb",
+      "width": 48,
+      "height": 48
+    },
+    "save": {
+      "image": "assets/icons/save.argb",
+      "width": 48,
+      "height": 48
+    },
+    "screen": {
+      "image": "assets/icons/screen.argb",
+      "width": 48,
+      "height": 48
+    },
+    "search": {
+      "image": "assets/icons/search.argb",
+      "width": 48,
+      "height": 48
+    },
+    "settings": {
+      "image": "assets/icons/settings.argb",
+      "width": 48,
+      "height": 48
+    },
+    "shortcut": {
+      "image": "assets/icons/shortcut.argb",
+      "width": 48,
+      "height": 48
+    },
+    "star": {
+      "image": "assets/icons/star.argb",
+      "width": 48,
+      "height": 48
+    },
+    "themes": {
+      "image": "assets/icons/themes.argb",
+      "width": 48,
+      "height": 48
+    },
+    "voicedialer": {
+      "image": "assets/icons/voicedialer.argb",
+      "width": 48,
+      "height": 48
+    },
+    "youtube": {
+      "image": "assets/icons/youtube.argb",
+      "width": 48,
+      "height": 48
+    }
+  },
+  "widgets": [
+    {
+      "type": "clock",
+      "size": "3,3",
+      "hand_color": "#f4f4f4",
+      "second_color": "#b6e33a",
+      "hub_color": "#3a3f46"
+    }
+  ],
+  "status_bar": {
+    "visible": true,
+    "height": 25,
+    "font_size": 12,
+    "show_clock": true,
+    "clock_format": "%I:%M %p",
+    "clock_align": "right",
+    "show_title": false,
+    "show_battery": true,
+    "background": "#07090c",
+    "text": "#f2f2f2"
+  },
+  "dock": {
+    "visible": true,
+    "height": 56,
+    "margin": 0,
+    "floating": false,
+    "radius": 0,
+    "capacity": 5,
+    "gap": 0,
+    "pad_x": 0,
+    "home_button": false,
+    "tasks_button": false,
+    "center_action": "apps",
+    "app_slots": 4,
+    "icon_size": 48,
+    "center_lift": 11,
+    "background_image": "dock_bg",
+    "home_image": "dock_home",
+    "tasks_image": "dock_tasks",
+    "center_image": "dock_all_apps",
+    "show_labels": false,
+    "font_size": 12,
+    "background": "#0d1014",
+    "accent": "#33b5e5",
+    "text": "#ffffff"
+  },
+  "nav_bar": {
+    "visible": true,
+    "height": 34,
+    "background": "#07090c",
+    "back_image": "nav_back",
+    "home_image": "nav_home",
+    "recent_image": "nav_recent"
+  },
+  "launcher": {
+    "tile_style": "icons",
+    "columns": 4,
+    "padding": 0,
+    "gap": 0,
+    "tile_radius": 0,
+    "tile_opacity": 0,
+    "tile_shadow": false,
+    "glyph_font_size": 28,
+    "label_font_size": 12,
+    "icon_size": 48,
+    "cell_height": 76,
+    "tile": "#1b232c",
+    "tile_pressed": "#26313d",
+    "label": "#ffffff"
+  },
+  "editor": {
+    "style": "carousel",
+    "pullback": true,
+    "orbit": true,
+    "blur_background": true,
+    "panel_pop": true,
+    "wrap": true,
+    "background_dim": 30
+  },
+  "window": {
+    "margin": 0
+  },
+  "motion": {
+    "enabled": true,
+    "duration_ms": 120
+  }
+}
